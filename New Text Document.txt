@@ -1,0 +1,1523 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediaMAAT | Marketing • Media • Communications — Strategy, Creativity & Measurable Growth</title>
+    <meta name="description" content="MediaMAAT is a premier full-service Marketing, Web Design, E-Commerce Store Design, Landing Page, SEO, and IT Solutions agency delivering measurable growth.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome 6 Free CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: {
+                            950: '#050811',
+                            900: '#070B14',
+                            850: '#0B1120',
+                            800: '#111827',
+                            700: '#1E293B',
+                        },
+                        gold: {
+                            300: '#F9E29C',
+                            400: '#F3D06B',
+                            500: '#D4AF37',
+                            600: '#B8860B',
+                            700: '#8E6506',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'shimmer': 'shimmer 3s linear infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '200% center' },
+                            '100%': { backgroundPosition: '-200% center' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom metallic gold gradient text & subtle utilities */
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #F9E29C 0%, #D4AF37 45%, #F3D06B 75%, #B8860B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-gold-gradient {
+            background: linear-gradient(135deg, #F3D06B 0%, #D4AF37 50%, #B8860B 100%);
+        }
+        .bg-gold-gradient:hover {
+            background: linear-gradient(135deg, #F9E29C 0%, #E5C158 50%, #C6930E 100%);
+        }
+        .gold-border-glow {
+            box-shadow: 0 0 35px -10px rgba(212, 175, 55, 0.22);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #070B14;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1E293B;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D4AF37;
+        }
+    </style>
+</head>
+<body class="bg-obsidian-900 text-slate-200 antialiased selection:bg-gold-500 selection:text-obsidian-950 overflow-x-hidden">
+
+    <!-- ==================== STICKY GLASSMORPHIC NAVIGATION ==================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-obsidian-900/90 backdrop-blur-xl border-b border-gold-500/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20 sm:h-22">
+                
+                <!-- Brand Logo (Uses uploaded logo.webp with clean fallback) -->
+                <a href="#home" class="flex items-center gap-3 group focus:outline-none py-2">
+                    <img src="logo.webp" alt="MediaMAAT - Marketing, Media, Communications" 
+                         class="h-11 sm:h-13 w-auto object-contain rounded-lg transition-transform duration-300 group-hover:scale-[1.02]"
+                         onerror="this.style.display='none'; document.getElementById('logo-fallback').classList.remove('hidden');">
+                    
+                    <!-- Fallback Brand Mark if logo.webp is not yet placed in the same directory -->
+                    <div id="logo-fallback" class="hidden flex items-center gap-3">
+                        <div class="w-11 h-11 rounded-xl bg-gold-gradient flex items-center justify-center text-obsidian-950 font-display font-extrabold text-xl shadow-lg shadow-gold-500/20">
+                            M
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="font-display font-extrabold text-xl tracking-tight text-white leading-none">
+                                Media<span class="text-gold-400">MAAT</span>
+                            </span>
+                            <span class="text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-400 mt-1">
+                                Marketing • Media • Communications
+                            </span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-7">
+                    <a href="#services" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">Services</a>
+                    <a href="#portfolio" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">Completed Works</a>
+                    <a href="#process" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">Process</a>
+                    <a href="#about" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">Leadership</a>
+                    <a href="#reviews" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">Client Reviews</a>
+                    <a href="#contact" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">Contact</a>
+                </nav>
+
+                <!-- Desktop Primary CTA -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="#contact" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gold-gradient text-obsidian-950 text-sm font-bold shadow-lg shadow-gold-500/20 hover:shadow-gold-500/35 transition-all transform hover:-translate-y-0.5">
+                        <span>Get Free Audit</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle Navigation Menu" class="lg:hidden p-2.5 rounded-xl text-gold-400 hover:bg-white/5 border border-gold-500/20 focus:outline-none">
+                    <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-obsidian-850 border-b border-gold-500/20 px-4 pt-3 pb-6 space-y-1.5 shadow-2xl">
+            <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-gold-500/10 hover:text-gold-400">Services</a>
+            <a href="#portfolio" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-gold-500/10 hover:text-gold-400">Completed Works</a>
+            <a href="#process" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-gold-500/10 hover:text-gold-400">Our Process</a>
+            <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-gold-500/10 hover:text-gold-400">Founder & Leadership</a>
+            <a href="#reviews" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-gold-500/10 hover:text-gold-400">Client Reviews</a>
+            <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-gold-500/10 hover:text-gold-400">Contact</a>
+            <div class="pt-3 px-1">
+                <a href="#contact" class="mobile-nav-link w-full flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-gold-gradient text-obsidian-950 font-bold shadow-lg">
+                    <span>Get Free Growth Audit</span>
+                    <i class="fa-solid fa-bolt"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden bg-obsidian-950">
+        <!-- Ambient Luxury Gold & Deep Navy Glows -->
+        <div class="absolute top-12 left-1/4 w-[28rem] h-[28rem] bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 right-1/5 w-[30rem] h-[30rem] bg-blue-600/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(#1E293B_1px,transparent_1px)] [background-size:32px_32px] opacity-30 pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                
+                <!-- Left Column: Brand Positioning & CTAs -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <!-- Brand Pillars Pill -->
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-gold-500/10 border border-gold-500/30 text-gold-300 text-xs sm:text-sm font-semibold tracking-wide mb-6">
+                        <span class="w-2 h-2 rounded-full bg-gold-400 animate-ping"></span>
+                        <span>Strategy &nbsp;|&nbsp; Creativity &nbsp;|&nbsp; Measurable Growth</span>
+                    </div>
+
+                    <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.5rem] tracking-tight text-white leading-[1.14] mb-6">
+                        Architecting High-Converting <span class="text-gold-gradient">Digital Brands, Stores & Growth Engines</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed mb-8">
+                        Welcome to <strong class="text-white">MediaMAAT</strong> — where executive marketing strategy meets precision web design, high-converting e-commerce stores, landing pages, SEO, and custom IT automation. We turn ambitious visions into predictable, scalable revenue.
+                    </p>
+
+                    <!-- Primary & Secondary CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-10">
+                        <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-gold-gradient text-obsidian-950 font-bold text-base shadow-xl shadow-gold-500/20 transition-all transform hover:-translate-y-0.5">
+                            <i class="fa-solid fa-rocket"></i>
+                            <span>Start Your Project</span>
+                        </a>
+                        <a href="#portfolio" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-white/5 hover:bg-white/10 border border-gold-500/25 text-white font-semibold text-base backdrop-blur-sm transition-all">
+                            <span>Explore Completed Works</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gold-400"></i>
+                        </a>
+                    </div>
+
+                    <!-- Executive Performance Metrics -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-7 border-t border-white/10 max-w-2xl mx-auto lg:mx-0">
+                        <div>
+                            <div class="font-display font-extrabold text-2xl sm:text-3xl text-gold-400">240+</div>
+                            <div class="text-xs text-slate-400 mt-0.5">Projects Delivered</div>
+                        </div>
+                        <div>
+                            <div class="font-display font-extrabold text-2xl sm:text-3xl text-white">4.9<span class="text-gold-400 text-xl">★</span></div>
+                            <div class="text-xs text-slate-400 mt-0.5">Client Review Score</div>
+                        </div>
+                        <div>
+                            <div class="font-display font-extrabold text-2xl sm:text-3xl text-gold-400">3.8x</div>
+                            <div class="text-xs text-slate-400 mt-0.5">Avg. Campaign ROAS</div>
+                        </div>
+                        <div>
+                            <div class="font-display font-extrabold text-2xl sm:text-3xl text-emerald-400">98%</div>
+                            <div class="text-xs text-slate-400 mt-0.5">Client Retention</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Executive Growth Console -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-md lg:max-w-none animate-float">
+                        <div class="rounded-3xl bg-obsidian-850/95 border border-gold-500/25 backdrop-blur-xl p-6 sm:p-8 shadow-2xl gold-border-glow">
+                            <div class="flex items-center justify-between pb-5 mb-6 border-b border-white/10">
+                                <div>
+                                    <span class="text-[11px] font-bold uppercase tracking-widest text-gold-400">MediaMAAT Intelligence</span>
+                                    <h3 class="font-display font-bold text-lg text-white mt-0.5">Full-Funnel Revenue System</h3>
+                                </div>
+                                <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 text-xs font-semibold border border-emerald-500/30">
+                                    <i class="fa-solid fa-arrow-trend-up mr-1"></i> +285% ROI
+                                </span>
+                            </div>
+
+                            <!-- Performance Bars -->
+                            <div class="space-y-4 mb-6">
+                                <div class="p-3.5 rounded-2xl bg-obsidian-950/80 border border-white/5">
+                                    <div class="flex justify-between text-xs mb-2">
+                                        <span class="text-slate-300 font-medium"><i class="fa-solid fa-store text-gold-400 mr-1.5"></i> E-Commerce & Store CRO</span>
+                                        <span class="text-gold-400 font-bold">+4.6x Sales</span>
+                                    </div>
+                                    <div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
+                                        <div class="h-full bg-gold-gradient rounded-full w-[92%]"></div>
+                                    </div>
+                                </div>
+
+                                <div class="p-3.5 rounded-2xl bg-obsidian-950/80 border border-white/5">
+                                    <div class="flex justify-between text-xs mb-2">
+                                        <span class="text-slate-300 font-medium"><i class="fa-solid fa-bullseye text-gold-400 mr-1.5"></i> Paid Media (Meta & Google)</span>
+                                        <span class="text-emerald-400 font-bold">4.9x ROAS</span>
+                                    </div>
+                                    <div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
+                                        <div class="h-full bg-gradient-to-r from-gold-500 to-emerald-400 rounded-full w-[86%]"></div>
+                                    </div>
+                                </div>
+
+                                <div class="p-3.5 rounded-2xl bg-obsidian-950/80 border border-white/5">
+                                    <div class="flex justify-between text-xs mb-2">
+                                        <span class="text-slate-300 font-medium"><i class="fa-solid fa-magnifying-glass-chart text-gold-400 mr-1.5"></i> Search & Landing Page Speed</span>
+                                        <span class="text-gold-300 font-bold">99 / 100</span>
+                                    </div>
+                                    <div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
+                                        <div class="h-full bg-gold-gradient rounded-full w-[96%]"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Pillar Badges -->
+                            <div class="grid grid-cols-2 gap-3">
+                                <div class="flex items-center gap-3 p-3 rounded-2xl bg-white/[0.03] border border-gold-500/15">
+                                    <div class="w-9 h-9 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-layer-group"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-white">Store & Web UI</div>
+                                        <div class="text-[11px] text-slate-400">Built to Convert</div>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-3 p-3 rounded-2xl bg-white/[0.03] border border-gold-500/15">
+                                    <div class="w-9 h-9 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-microchip"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-white">IT & Automation</div>
+                                        <div class="text-[11px] text-slate-400">Smart Scaling</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== COMPREHENSIVE SERVICES SECTION ==================== -->
+    <section id="services" class="py-20 lg:py-28 bg-obsidian-900 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-gold-500/10 border border-gold-500/25 text-gold-400 text-xs font-bold uppercase tracking-widest mb-3">
+                    360° Agency Capabilities
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mb-4">
+                    Everything You Need to Launch, Market & Scale Online
+                </h2>
+                <p class="text-slate-400 text-base sm:text-lg">
+                    From conversion-engineered websites, e-commerce stores, and landing pages to aggressive performance marketing, SEO, and custom IT automation.
+                </p>
+            </div>
+
+            <!-- 8-Card Comprehensive Services Grid -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- 1. Digital Marketing & Paid Ads -->
+                <div class="group bg-obsidian-850 rounded-3xl p-7 border border-white/10 hover:border-gold-500/50 transition-all duration-300 flex flex-col justify-between hover:-translate-y-1">
+                    <div>
+                        <div class="w-13 h-13 rounded-2xl bg-gold-500/10 text-gold-400 group-hover:bg-gold-gradient group-hover:text-obsidian-950 flex items-center justify-center text-2xl transition-all mb-5">
+                            <i class="fa-solid fa-bullhorn"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white mb-2.5">Digital Marketing & Paid Ads</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                            ROI-obsessed Meta (Facebook/Instagram), Google Search, Shopping, and YouTube ad campaigns engineered to lower CPA and scale profitable sales.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-gold-400">
+                        <span>Meta • Google • TikTok Ads</span>
+                        <a href="#contact" onclick="selectService('Digital Marketing & Paid Ads')" class="hover:translate-x-1 transition-transform"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- 2. Web Design & Custom Development -->
+                <div class="group bg-obsidian-850 rounded-3xl p-7 border border-white/10 hover:border-gold-500/50 transition-all duration-300 flex flex-col justify-between hover:-translate-y-1">
+                    <div>
+                        <div class="w-13 h-13 rounded-2xl bg-gold-500/10 text-gold-400 group-hover:bg-gold-gradient group-hover:text-obsidian-950 flex items-center justify-center text-2xl transition-all mb-5">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white mb-2.5">Web Design & Development</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                            Bespoke corporate websites, WordPress builds, and full-stack web applications crafted with luxury UI/UX, blazing speed, and mobile-first responsiveness.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-gold-400">
+                        <span>WordPress • Custom UI/UX</span>
+                        <a href="#contact" onclick="selectService('Web Design & Development')" class="hover:translate-x-1 transition-transform"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- 3. E-Commerce & Store Design -->
+                <div class="group bg-obsidian-850 rounded-3xl p-7 border border-white/10 hover:border-gold-500/50 transition-all duration-300 flex flex-col justify-between hover:-translate-y-1">
+                    <div>
+                        <div class="w-13 h-13 rounded-2xl bg-gold-500/10 text-gold-400 group-hover:bg-gold-gradient group-hover:text-obsidian-950 flex items-center justify-center text-2xl transition-all mb-5">
+                            <i class="fa-solid fa-store"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white mb-2.5">E-Commerce & Store Design</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                            Complete Shopify, WooCommerce, and custom online stores with seamless payment gateways, one-click checkout, upsell flows, and inventory sync.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-gold-400">
+                        <span>Shopify • WooCommerce</span>
+                        <a href="#contact" onclick="selectService('E-Commerce & Store Design')" class="hover:translate-x-1 transition-transform"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- 4. High-Converting Landing Pages -->
+                <div class="group bg-obsidian-850 rounded-3xl p-7 border border-white/10 hover:border-gold-500/50 transition-all duration-300 flex flex-col justify-between hover:-translate-y-1">
+                    <div>
+                        <div class="w-13 h-13 rounded-2xl bg-gold-500/10 text-gold-400 group-hover:bg-gold-gradient group-hover:text-obsidian-950 flex items-center justify-center text-2xl transition-all mb-5">
+                            <i class="fa-solid fa-magnet"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white mb-2.5">High-Converting Landing Pages</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                            Persuasive sales funnels, lead-generation pages, and product launch pages designed with behavioral copywriting and CRO to maximize ad traffic ROI.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-gold-400">
+                        <span>Sales Funnels • CRO Design</span>
+                        <a href="#contact" onclick="selectService('High-Converting Landing Pages')" class="hover:translate-x-1 transition-transform"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- 5. Search Engine Optimization (SEO) -->
+                <div class="group bg-obsidian-850 rounded-3xl p-7 border border-white/10 hover:border-gold-500/50 transition-all duration-300 flex flex-col justify-between hover:-translate-y-1">
+                    <div>
+                        <div class="w-13 h-13 rounded-2xl bg-gold-500/10 text-gold-400 group-hover:bg-gold-gradient group-hover:text-obsidian-950 flex items-center justify-center text-2xl transition-all mb-5">
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white mb-2.5">SEO & Organic Growth</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                            Capture high-intent searchers on Google with technical SEO audits, on-page architecture, authority link building, and dominant Local GMB ranking.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-gold-400">
+                        <span>Technical • Local • E-Com SEO</span>
+                        <a href="#contact" onclick="selectService('SEO & Organic Growth')" class="hover:translate-x-1 transition-transform"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- 6. Social Media & Media Communications -->
+                <div class="group bg-obsidian-850 rounded-3xl p-7 border border-white/10 hover:border-gold-500/50 transition-all duration-300 flex flex-col justify-between hover:-translate-y-1">
+                    <div>
+                        <div class="w-13 h-13 rounded-2xl bg-gold-500/10 text-gold-400 group-hover:bg-gold-gradient group-hover:text-obsidian-950 flex items-center justify-center text-2xl transition-all mb-5">
+                            <i class="fa-solid fa-photo-film"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white mb-2.5">Media & Social Management</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                            Full-service social media management, viral Reels/short-form video production, strategic PR communications, and active community growth.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-gold-400">
+                        <span>Content • Video • PR Strategy</span>
+                        <a href="#contact" onclick="selectService('Media & Social Management')" class="hover:translate-x-1 transition-transform"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- 7. Branding & Creative Direction -->
+                <div class="group bg-obsidian-850 rounded-3xl p-7 border border-white/10 hover:border-gold-500/50 transition-all duration-300 flex flex-col justify-between hover:-translate-y-1">
+                    <div>
+                        <div class="w-13 h-13 rounded-2xl bg-gold-500/10 text-gold-400 group-hover:bg-gold-gradient group-hover:text-obsidian-950 flex items-center justify-center text-2xl transition-all mb-5">
+                            <i class="fa-solid fa-pen-nib"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white mb-2.5">Branding & Creative Graphics</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                            Iconic logo systems, complete brand guidelines, scroll-stopping ad creatives, packaging mockups, and cohesive visual storytelling.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-gold-400">
+                        <span>Identity • Ad Creatives • UI</span>
+                        <a href="#contact" onclick="selectService('Branding & Creative Graphics')" class="hover:translate-x-1 transition-transform"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- 8. IT Solutions & Business Automation -->
+                <div class="group bg-obsidian-850 rounded-3xl p-7 border border-white/10 hover:border-gold-500/50 transition-all duration-300 flex flex-col justify-between hover:-translate-y-1">
+                    <div>
+                        <div class="w-13 h-13 rounded-2xl bg-gold-500/10 text-gold-400 group-hover:bg-gold-gradient group-hover:text-obsidian-950 flex items-center justify-center text-2xl transition-all mb-5">
+                            <i class="fa-solid fa-gears"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-white mb-2.5">IT & Business Automation</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                            AI chatbots, WhatsApp & Messenger sales automation, CRM pipelines, server-side CAPI tracking, and custom IT infrastructure consulting.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-gold-400">
+                        <span>AI Bots • CRM • CAPI Tracking</span>
+                        <a href="#contact" onclick="selectService('IT & Business Automation')" class="hover:translate-x-1 transition-transform"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== COMPLETED WORKS / PORTFOLIO SHOWCASE ==================== -->
+    <section id="portfolio" class="py-20 lg:py-28 bg-obsidian-950 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Header & Category Filter Tabs -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-gold-500/10 border border-gold-500/25 text-gold-400 text-xs font-bold uppercase tracking-widest mb-3">
+                        Proven Track Record
+                    </span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">
+                        Selected Completed Works & Case Studies
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base mt-2 max-w-2xl">
+                        Explore real-world websites, high-converting online stores, landing pages, and performance marketing campaigns engineered by MediaMAAT.
+                    </p>
+                </div>
+
+                <!-- Interactive Filter Buttons -->
+                <div class="flex flex-wrap gap-2" id="portfolio-filters">
+                    <button data-filter="all" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-gold-gradient text-obsidian-950 shadow-md transition-all cursor-pointer">
+                        All Works (8)
+                    </button>
+                    <button data-filter="web" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-obsidian-850 text-slate-300 border border-white/10 hover:border-gold-500/40 transition-all cursor-pointer">
+                        Web & Landing Pages
+                    </button>
+                    <button data-filter="store" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-obsidian-850 text-slate-300 border border-white/10 hover:border-gold-500/40 transition-all cursor-pointer">
+                        E-Commerce Stores
+                    </button>
+                    <button data-filter="marketing" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-obsidian-850 text-slate-300 border border-white/10 hover:border-gold-500/40 transition-all cursor-pointer">
+                        Marketing & SEO
+                    </button>
+                    <button data-filter="it" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-obsidian-850 text-slate-300 border border-white/10 hover:border-gold-500/40 transition-all cursor-pointer">
+                        IT & Branding
+                    </button>
+                </div>
+            </div>
+
+            <!-- 8-Project Portfolio Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6" id="portfolio-grid">
+                
+                <!-- Project 1: Store Design -->
+                <article data-category="store" class="portfolio-card group bg-obsidian-850 rounded-3xl overflow-hidden border border-white/10 hover:border-gold-500/50 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-gradient-to-br from-obsidian-800 via-amber-950/50 to-obsidian-900 p-5 flex flex-col justify-between relative border-b border-white/10">
+                            <div class="flex justify-between items-center">
+                                <span class="px-3 py-1 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300 text-[11px] font-semibold">E-Commerce Store</span>
+                                <i class="fa-solid fa-bag-shopping text-gold-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-display font-extrabold text-2xl text-gold-400">$145K+/mo</div>
+                                <div class="text-xs text-slate-300">Shopify Plus Luxury Fashion Store</div>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-display font-bold text-base text-white mb-2 group-hover:text-gold-400 transition-colors">Aurelia Couture Storefront</h3>
+                            <p class="text-xs text-slate-400 leading-relaxed mb-4">
+                                Custom high-converting Shopify theme, slide-out upsell cart, and mobile express checkout that boosted store conversion rate from 1.4% to 4.1%.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button onclick="openCaseModal(0)" class="w-full py-2.5 rounded-xl bg-white/5 hover:bg-gold-500/15 border border-white/10 hover:border-gold-500/40 text-xs font-semibold text-gold-300 transition-all flex items-center justify-center gap-2 cursor-pointer">
+                            <span>View Case Study</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Project 2: Landing Page & CRO -->
+                <article data-category="web" class="portfolio-card group bg-obsidian-850 rounded-3xl overflow-hidden border border-white/10 hover:border-gold-500/50 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-gradient-to-br from-obsidian-800 via-blue-950/60 to-obsidian-900 p-5 flex flex-col justify-between relative border-b border-white/10">
+                            <div class="flex justify-between items-center">
+                                <span class="px-3 py-1 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300 text-[11px] font-semibold">Landing Page & CRO</span>
+                                <i class="fa-solid fa-bullseye text-gold-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-display font-extrabold text-2xl text-gold-400">+310% Leads</div>
+                                <div class="text-xs text-slate-300">SaaS Product Launch Funnel</div>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-display font-bold text-base text-white mb-2 group-hover:text-gold-400 transition-colors">FinPulse AI SaaS Funnel</h3>
+                            <p class="text-xs text-slate-400 leading-relaxed mb-4">
+                                Interactive high-converting landing page with ROI calculator, social proof architecture, and sub-second load speed for paid Google & LinkedIn traffic.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button onclick="openCaseModal(1)" class="w-full py-2.5 rounded-xl bg-white/5 hover:bg-gold-500/15 border border-white/10 hover:border-gold-500/40 text-xs font-semibold text-gold-300 transition-all flex items-center justify-center gap-2 cursor-pointer">
+                            <span>View Case Study</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Project 3: Paid Ads & Marketing -->
+                <article data-category="marketing" class="portfolio-card group bg-obsidian-850 rounded-3xl overflow-hidden border border-white/10 hover:border-gold-500/50 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-gradient-to-br from-obsidian-800 via-emerald-950/50 to-obsidian-900 p-5 flex flex-col justify-between relative border-b border-white/10">
+                            <div class="flex justify-between items-center">
+                                <span class="px-3 py-1 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300 text-[11px] font-semibold">Meta & Google Ads</span>
+                                <i class="fa-solid fa-chart-line text-gold-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-display font-extrabold text-2xl text-gold-400">4.8x ROAS</div>
+                                <div class="text-xs text-slate-300">90-Day Omnichannel Scaling</div>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-display font-bold text-base text-white mb-2 group-hover:text-gold-400 transition-colors">UrbanCart Lifestyle & Tech</h3>
+                            <p class="text-xs text-slate-400 leading-relaxed mb-4">
+                                Full-funnel Meta Conversion API setup, dynamic catalog retargeting, and high-converting video ad creatives that slashed customer acquisition cost by 44%.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button onclick="openCaseModal(2)" class="w-full py-2.5 rounded-xl bg-white/5 hover:bg-gold-500/15 border border-white/10 hover:border-gold-500/40 text-xs font-semibold text-gold-300 transition-all flex items-center justify-center gap-2 cursor-pointer">
+                            <span>View Case Study</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Project 4: Web Design -->
+                <article data-category="web" class="portfolio-card group bg-obsidian-850 rounded-3xl overflow-hidden border border-white/10 hover:border-gold-500/50 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-gradient-to-br from-obsidian-800 via-purple-950/50 to-obsidian-900 p-5 flex flex-col justify-between relative border-b border-white/10">
+                            <div class="flex justify-between items-center">
+                                <span class="px-3 py-1 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300 text-[11px] font-semibold">Corporate Web Design</span>
+                                <i class="fa-solid fa-building text-gold-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-display font-extrabold text-2xl text-gold-400">99/100 Speed</div>
+                                <div class="text-xs text-slate-300">Real Estate & Property Portal</div>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-display font-bold text-base text-white mb-2 group-hover:text-gold-400 transition-colors">CrownHaven Developments</h3>
+                            <p class="text-xs text-slate-400 leading-relaxed mb-4">
+                                Executive real estate web platform with interactive floor-plan viewers, virtual tour embeds, and instant WhatsApp property advisor booking.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button onclick="openCaseModal(3)" class="w-full py-2.5 rounded-xl bg-white/5 hover:bg-gold-500/15 border border-white/10 hover:border-gold-500/40 text-xs font-semibold text-gold-300 transition-all flex items-center justify-center gap-2 cursor-pointer">
+                            <span>View Case Study</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Project 5: WooCommerce Store -->
+                <article data-category="store" class="portfolio-card group bg-obsidian-850 rounded-3xl overflow-hidden border border-white/10 hover:border-gold-500/50 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-gradient-to-br from-obsidian-800 via-rose-950/50 to-obsidian-900 p-5 flex flex-col justify-between relative border-b border-white/10">
+                            <div class="flex justify-between items-center">
+                                <span class="px-3 py-1 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300 text-[11px] font-semibold">WooCommerce Store</span>
+                                <i class="fa-solid fa-cart-shopping text-gold-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-display font-extrabold text-2xl text-gold-400">+225% AOV</div>
+                                <div class="text-xs text-slate-300">Organic Skincare & Beauty Brand</div>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-display font-bold text-base text-white mb-2 group-hover:text-gold-400 transition-colors">VelvetBloom Cosmetics</h3>
+                            <p class="text-xs text-slate-400 leading-relaxed mb-4">
+                                Custom WordPress & WooCommerce store featuring bundle builders, local & international payment gateways, and automated abandoned cart recovery.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button onclick="openCaseModal(4)" class="w-full py-2.5 rounded-xl bg-white/5 hover:bg-gold-500/15 border border-white/10 hover:border-gold-500/40 text-xs font-semibold text-gold-300 transition-all flex items-center justify-center gap-2 cursor-pointer">
+                            <span>View Case Study</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Project 6: SEO Dominance -->
+                <article data-category="marketing" class="portfolio-card group bg-obsidian-850 rounded-3xl overflow-hidden border border-white/10 hover:border-gold-500/50 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-gradient-to-br from-obsidian-800 via-cyan-950/50 to-obsidian-900 p-5 flex flex-col justify-between relative border-b border-white/10">
+                            <div class="flex justify-between items-center">
+                                <span class="px-3 py-1 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300 text-[11px] font-semibold">Technical & Local SEO</span>
+                                <i class="fa-solid fa-ranking-star text-gold-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-display font-extrabold text-2xl text-gold-400">#1 Rankings</div>
+                                <div class="text-xs text-slate-300">34 High-Intent Buyer Keywords</div>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-display font-bold text-base text-white mb-2 group-hover:text-gold-400 transition-colors">PrimeMed Diagnostics</h3>
+                            <p class="text-xs text-slate-400 leading-relaxed mb-4">
+                                Comprehensive schema markup, content hubs, and Google Business Profile optimization generating 1,600+ monthly organic patient appointments.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button onclick="openCaseModal(5)" class="w-full py-2.5 rounded-xl bg-white/5 hover:bg-gold-500/15 border border-white/10 hover:border-gold-500/40 text-xs font-semibold text-gold-300 transition-all flex items-center justify-center gap-2 cursor-pointer">
+                            <span>View Case Study</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Project 7: IT & Automation -->
+                <article data-category="it" class="portfolio-card group bg-obsidian-850 rounded-3xl overflow-hidden border border-white/10 hover:border-gold-500/50 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-gradient-to-br from-obsidian-800 via-indigo-950/60 to-obsidian-900 p-5 flex flex-col justify-between relative border-b border-white/10">
+                            <div class="flex justify-between items-center">
+                                <span class="px-3 py-1 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300 text-[11px] font-semibold">IT & AI Automation</span>
+                                <i class="fa-solid fa-robot text-gold-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-display font-extrabold text-2xl text-gold-400">24/7 AI Sales</div>
+                                <div class="text-xs text-slate-300">CRM + WhatsApp Bot Ecosystem</div>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-display font-bold text-base text-white mb-2 group-hover:text-gold-400 transition-colors">Apex Global Edu Consultancy</h3>
+                            <p class="text-xs text-slate-400 leading-relaxed mb-4">
+                                Automated student lead qualification across WhatsApp, Instagram DM, and website forms directly synced into a custom counselor CRM dashboard.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button onclick="openCaseModal(6)" class="w-full py-2.5 rounded-xl bg-white/5 hover:bg-gold-500/15 border border-white/10 hover:border-gold-500/40 text-xs font-semibold text-gold-300 transition-all flex items-center justify-center gap-2 cursor-pointer">
+                            <span>View Case Study</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Project 8: Brand Identity & Media -->
+                <article data-category="it" class="portfolio-card group bg-obsidian-850 rounded-3xl overflow-hidden border border-white/10 hover:border-gold-500/50 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-gradient-to-br from-obsidian-800 via-yellow-950/50 to-obsidian-900 p-5 flex flex-col justify-between relative border-b border-white/10">
+                            <div class="flex justify-between items-center">
+                                <span class="px-3 py-1 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300 text-[11px] font-semibold">Branding & Media</span>
+                                <i class="fa-solid fa-crown text-gold-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-display font-extrabold text-2xl text-gold-400">1.8M+ Views</div>
+                                <div class="text-xs text-slate-300">Complete Rebrand & Launch Media</div>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-display font-bold text-base text-white mb-2 group-hover:text-gold-400 transition-colors">Nexus Roasters & Cafe</h3>
+                            <p class="text-xs text-slate-400 leading-relaxed mb-4">
+                                Luxury visual identity, packaging design, commercial Reels production, and influencer launch campaign that sold out initial stock in 11 days.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button onclick="openCaseModal(7)" class="w-full py-2.5 rounded-xl bg-white/5 hover:bg-gold-500/15 border border-white/10 hover:border-gold-500/40 text-xs font-semibold text-gold-300 transition-all flex items-center justify-center gap-2 cursor-pointer">
+                            <span>View Case Study</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4-STEP EXECUTION PROCESS ==================== -->
+    <section id="process" class="py-20 bg-obsidian-900 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-gold-500/10 border border-gold-500/25 text-gold-400 text-xs font-bold uppercase tracking-widest mb-3">
+                    How We Work
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">
+                    From Strategy to Measurable Growth
+                </h2>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-7 rounded-3xl bg-obsidian-850 border border-white/10 relative">
+                    <span class="font-display font-extrabold text-4xl text-gold-500/25 block mb-3">01</span>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Discovery & Audit</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">We analyze your current website, store funnel, ad accounts, and competitors to uncover immediate revenue leaks.</p>
+                </div>
+                <div class="p-7 rounded-3xl bg-obsidian-850 border border-white/10 relative">
+                    <span class="font-display font-extrabold text-4xl text-gold-500/25 block mb-3">02</span>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Creative & Tech Architecture</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">Our designers and engineers craft your high-converting web pages, store UI, ad creatives, and tracking pixels.</p>
+                </div>
+                <div class="p-7 rounded-3xl bg-obsidian-850 border border-white/10 relative">
+                    <span class="font-display font-extrabold text-4xl text-gold-500/25 block mb-3">03</span>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Precision Launch</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">We deploy your campaigns, SEO infrastructure, and automation workflows with rigorous speed and QA testing.</p>
+                </div>
+                <div class="p-7 rounded-3xl bg-obsidian-850 border border-white/10 relative">
+                    <span class="font-display font-extrabold text-4xl text-gold-500/25 block mb-3">04</span>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Optimize & Scale</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">Continuous A/B testing, weekly transparent ROI reports, and budget scaling on winning audiences and funnels.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOUNDER & AGENCY LEADERSHIP SECTION ==================== -->
+    <section id="about" class="py-20 lg:py-28 bg-obsidian-950 border-t border-gold-500/15 relative overflow-hidden">
+        <div class="absolute -left-24 top-1/3 w-96 h-96 bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+                
+                <!-- Left Column: Executive Portrait (portrait.jpeg) -->
+                <div class="lg:col-span-5">
+                    <div class="relative max-w-md mx-auto">
+                        <!-- Gold Decorative Frame Accent -->
+                        <div class="absolute -inset-2.5 rounded-[2rem] bg-gradient-to-tr from-gold-600/40 via-gold-400/20 to-transparent blur-sm"></div>
+                        
+                        <div class="relative rounded-3xl overflow-hidden border-2 border-gold-500/40 bg-obsidian-850 shadow-2xl">
+                            <img src="portrait.jpeg" alt="Founder & Managing Director - MediaMAAT" 
+                                 class="w-full h-auto object-cover aspect-[4/5]"
+                                 onerror="this.src='https://placehold.co/600x750/0B1120/D4AF37?text=Founder+%26+CEO%0AMediaMAAT';">
+                            
+                            <!-- Executive Caption Overlay -->
+                            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-obsidian-950 via-obsidian-950/90 to-transparent p-6 pt-14">
+                                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/20 border border-gold-500/40 text-gold-300 text-[11px] font-bold uppercase tracking-wider mb-1.5">
+                                    Founder & Managing Director
+                                </div>
+                                <h3 class="font-display font-bold text-xl text-white">Leadership at MediaMAAT</h3>
+                                <p class="text-xs text-slate-300 mt-0.5">Digital Growth Strategist • Web & E-Commerce Architect</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Agency Vision & Core Advantages -->
+                <div class="lg:col-span-7">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-gold-500/10 border border-gold-500/25 text-gold-400 text-xs font-bold uppercase tracking-widest mb-4">
+                        About MediaMAAT
+                    </span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mb-5 leading-tight">
+                        Where Creative Media Meets <span class="text-gold-gradient">Data-Driven Technology</span>
+                    </h2>
+                    <p class="text-slate-300 text-base leading-relaxed mb-5">
+                        At <strong class="text-white">MediaMAAT</strong>, we believe modern businesses shouldn't have to choose between an agency that makes things look extraordinary and an IT partner that engineers measurable revenue.
+                    </p>
+                    <p class="text-slate-400 text-sm sm:text-base leading-relaxed mb-8">
+                        Guided by our three core pillars — <strong class="text-gold-300">Strategy, Creativity, and Measurable Growth</strong> — our multidisciplinary team designs high-converting websites, online stores, and landing pages while running precision paid ads, SEO, and custom IT automation that scale your bottom line.
+                    </p>
+
+                    <!-- Executive Pillars Grid -->
+                    <div class="grid sm:grid-cols-2 gap-4 mb-8">
+                        <div class="p-4 rounded-2xl bg-obsidian-850 border border-white/10 flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-chess-knight"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-white text-sm">Conversion-First Design</h4>
+                                <p class="text-xs text-slate-400 mt-1">Every pixel on your website, store, or landing page is built to turn visitors into buyers.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-obsidian-850 border border-white/10 flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-chart-pie"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-white text-sm">Transparent ROAS & Analytics</h4>
+                                <p class="text-xs text-slate-400 mt-1">No vanity metrics—full GA4, server-side CAPI tracking, and clear weekly ROI reports.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-obsidian-850 border border-white/10 flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-bolt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-white text-sm">All-In-One Growth Squad</h4>
+                                <p class="text-xs text-slate-400 mt-1">Web developers, media buyers, SEO specialists, and IT engineers working as one unit.</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-obsidian-850 border border-white/10 flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-headset"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-white text-sm">Direct Executive Access</h4>
+                                <p class="text-xs text-slate-400 mt-1">Dedicated account strategist and direct WhatsApp priority communication.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-4">
+                        <a href="#contact" class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl bg-gold-gradient text-obsidian-950 font-bold text-sm shadow-lg shadow-gold-500/20 transition-all hover:-translate-y-0.5">
+                            <i class="fa-solid fa-calendar-check"></i>
+                            <span>Book a 1-on-1 Strategy Call</span>
+                        </a>
+                        <a href="#reviews" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white font-semibold text-sm transition-all">
+                            <span>Read Client Reviews</span>
+                            <i class="fa-solid fa-star text-gold-400 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== VERIFIED CLIENT REVIEWS SECTION ==================== -->
+    <section id="reviews" class="py-20 lg:py-28 bg-obsidian-900 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Header + Aggregate Rating Summary -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
+                <div>
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-gold-500/10 border border-gold-500/25 text-gold-400 text-xs font-bold uppercase tracking-widest mb-3">
+                        Client Testimonials
+                    </span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">
+                        Rated 4.9/5 by Founders & Growing Brands
+                    </h2>
+                </div>
+
+                <!-- Verified Rating Pill -->
+                <div class="inline-flex items-center gap-4 px-5 py-3.5 rounded-2xl bg-obsidian-850 border border-gold-500/30">
+                    <div>
+                        <div class="flex items-center gap-1 text-gold-400 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="text-xs text-slate-400 mt-1">Based on 140+ Verified Projects</div>
+                    </div>
+                    <div class="h-9 w-px bg-white/10"></div>
+                    <div class="font-display font-extrabold text-2xl text-white">4.9<span class="text-sm text-slate-400 font-normal">/5</span></div>
+                </div>
+            </div>
+
+            <!-- 6 Detailed Client Reviews Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Review 1 -->
+                <div class="p-7 rounded-3xl bg-obsidian-850 border border-white/10 hover:border-gold-500/35 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex text-gold-400 text-xs gap-1">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/20">
+                                <i class="fa-solid fa-circle-check mr-1"></i>Verified Client
+                            </span>
+                        </div>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-6">
+                            "MediaMAAT redesigned our entire Shopify store and took over our Meta ads. Within 60 days, our checkout conversion rate more than doubled and our ROAS jumped from 1.7x to 4.6x. Truly top-tier execution!"
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-white/10">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-gold-gradient text-obsidian-950 font-display font-bold text-sm flex items-center justify-center">TR</div>
+                            <div>
+                                <div class="font-display font-bold text-sm text-white">Tanvir Rahman</div>
+                                <div class="text-xs text-slate-400">Founder, Aurelia & UrbanCart</div>
+                            </div>
+                        </div>
+                        <span class="text-[11px] text-gold-400 font-medium">Store & Ads</span>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="p-7 rounded-3xl bg-obsidian-850 border border-white/10 hover:border-gold-500/35 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex text-gold-400 text-xs gap-1">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/20">
+                                <i class="fa-solid fa-circle-check mr-1"></i>Verified Client
+                            </span>
+                        </div>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-6">
+                            "The landing page MediaMAAT built for our software launch converted at 14.8% right out of the gate. Their combination of persuasive copywriting, luxury UI, and fast technical delivery is unmatched."
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-white/10">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-gold-gradient text-obsidian-950 font-display font-bold text-sm flex items-center justify-center">SC</div>
+                            <div>
+                                <div class="font-display font-bold text-sm text-white">Sarah Chowdhury</div>
+                                <div class="text-xs text-slate-400">Co-Founder, FinPulse AI</div>
+                            </div>
+                        </div>
+                        <span class="text-[11px] text-gold-400 font-medium">Landing Page</span>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="p-7 rounded-3xl bg-obsidian-850 border border-white/10 hover:border-gold-500/35 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex text-gold-400 text-xs gap-1">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/20">
+                                <i class="fa-solid fa-circle-check mr-1"></i>Verified Client
+                            </span>
+                        </div>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-6">
+                            "We hired MediaMAAT for SEO, web development, and WhatsApp CRM automation. Today we rank #1 on Google for over 30 local medical search terms and never miss a patient inquiry."
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-white/10">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-gold-gradient text-obsidian-950 font-display font-bold text-sm flex items-center justify-center">MH</div>
+                            <div>
+                                <div class="font-display font-bold text-sm text-white">Dr. Mahmudul Hasan</div>
+                                <div class="text-xs text-slate-400">Director, PrimeMed Diagnostics</div>
+                            </div>
+                        </div>
+                        <span class="text-[11px] text-gold-400 font-medium">SEO & IT</span>
+                    </div>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="p-7 rounded-3xl bg-obsidian-850 border border-white/10 hover:border-gold-500/35 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex text-gold-400 text-xs gap-1">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/20">
+                                <i class="fa-solid fa-circle-check mr-1"></i>Verified Client
+                            </span>
+                        </div>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-6">
+                            "Our WooCommerce skincare store looks like an international luxury brand now. The bundle upsell feature they engineered increased our average order value by over 200%."
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-white/10">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-gold-gradient text-obsidian-950 font-display font-bold text-sm flex items-center justify-center">NA</div>
+                            <div>
+                                <div class="font-display font-bold text-sm text-white">Nusrat Akter</div>
+                                <div class="text-xs text-slate-400">CEO, VelvetBloom Cosmetics</div>
+                            </div>
+                        </div>
+                        <span class="text-[11px] text-gold-400 font-medium">Store Design</span>
+                    </div>
+                </div>
+
+                <!-- Review 5 -->
+                <div class="p-7 rounded-3xl bg-obsidian-850 border border-white/10 hover:border-gold-500/35 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex text-gold-400 text-xs gap-1">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/20">
+                                <i class="fa-solid fa-circle-check mr-1"></i>Verified Client
+                            </span>
+                        </div>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-6">
+                            "Professional, responsive, and deeply knowledgeable. They handled our corporate web portal, branding identity, and Google Ads lead pipeline seamlessly from start to finish."
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-white/10">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-gold-gradient text-obsidian-950 font-display font-bold text-sm flex items-center justify-center">FI</div>
+                            <div>
+                                <div class="font-display font-bold text-sm text-white">Farhan Islam</div>
+                                <div class="text-xs text-slate-400">MD, CrownHaven Properties</div>
+                            </div>
+                        </div>
+                        <span class="text-[11px] text-gold-400 font-medium">Web & Branding</span>
+                    </div>
+                </div>
+
+                <!-- Review 6 -->
+                <div class="p-7 rounded-3xl bg-obsidian-850 border border-white/10 hover:border-gold-500/35 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex text-gold-400 text-xs gap-1">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/20">
+                                <i class="fa-solid fa-circle-check mr-1"></i>Verified Client
+                            </span>
+                        </div>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-6">
+                            "Their creative Reels production and social media strategy gave our brand 1.8M+ organic views in our launch month. MediaMAAT truly delivers measurable growth."
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-white/10">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-gold-gradient text-obsidian-950 font-display font-bold text-sm flex items-center justify-center">RA</div>
+                            <div>
+                                <div class="font-display font-bold text-sm text-white">Rafiul Alam</div>
+                                <div class="text-xs text-slate-400">Founder, Nexus Roasters</div>
+                            </div>
+                        </div>
+                        <span class="text-[11px] text-gold-400 font-medium">Media & Growth</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT & PROJECT CONSULTATION SECTION ==================== -->
+    <section id="contact" class="py-20 lg:py-28 bg-obsidian-950 border-t border-gold-500/20 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-[28rem] h-[28rem] bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Left Column: Direct Executive Channels -->
+                <div class="lg:col-span-5">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-gold-500/10 border border-gold-500/25 text-gold-400 text-xs font-bold uppercase tracking-widest mb-4">
+                        Let's Scale Your Brand
+                    </span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mb-4">
+                        Ready for Strategy, Creativity & <span class="text-gold-gradient">Measurable Growth?</span>
+                    </h2>
+                    <p class="text-slate-300 text-base leading-relaxed mb-8">
+                        Tell us about your website, e-commerce store, landing page, or marketing goals. Our senior strategists respond within 2 business hours with an actionable roadmap.
+                    </p>
+
+                    <!-- Direct Contact Cards (Update WhatsApp & Email placeholders with your real info) -->
+                    <div class="space-y-4">
+                        <a href="https://wa.me/8801700000000?text=Hello%20MediaMAAT!%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" 
+                           class="flex items-center gap-4 p-4 rounded-2xl bg-obsidian-850 hover:bg-obsidian-800 border border-white/10 hover:border-gold-500/40 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <div class="text-xs text-slate-400">Priority WhatsApp Desk</div>
+                                <div class="font-display font-bold text-base text-white">+880 1700-000000</div>
+                            </div>
+                        </a>
+
+                        <a href="mailto:hello@mediamaat.com" 
+                           class="flex items-center gap-4 p-4 rounded-2xl bg-obsidian-850 hover:bg-obsidian-800 border border-white/10 hover:border-gold-500/40 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <div class="text-xs text-slate-400">Official Business Email</div>
+                                <div class="font-display font-bold text-base text-white">hello@mediamaat.com</div>
+                            </div>
+                        </a>
+
+                        <div class="flex items-center gap-4 p-4 rounded-2xl bg-obsidian-850 border border-white/10">
+                            <div class="w-12 h-12 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-globe"></i>
+                            </div>
+                            <div>
+                                <div class="text-xs text-slate-400">Global & Local Operations</div>
+                                <div class="font-display font-bold text-base text-white">Dhaka, Bangladesh • Serving Clients Worldwide</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Project Proposal Form -->
+                <div class="lg:col-span-7">
+                    <div class="bg-obsidian-850 rounded-3xl p-6 sm:p-10 border border-gold-500/25 shadow-2xl gold-border-glow">
+                        <h3 class="font-display font-bold text-2xl text-white mb-2">Request a Free Growth Proposal</h3>
+                        <p class="text-sm text-slate-400 mb-6">Select your required service below and get a customized strategy & quote.</p>
+
+                        <!-- Status Banner -->
+                        <div id="form-feedback" class="hidden mb-6 p-4 rounded-2xl text-sm font-medium"></div>
+
+                        <form id="contact-form" class="space-y-5" novalidate>
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="client-name" class="block text-xs font-bold uppercase tracking-wider text-gold-300 mb-2">Your Full Name *</label>
+                                    <input type="text" id="client-name" name="name" required placeholder="e.g. Arif Hossain"
+                                        class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950 border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-gold-500 transition-all">
+                                </div>
+                                <div>
+                                    <label for="client-email" class="block text-xs font-bold uppercase tracking-wider text-gold-300 mb-2">Email or WhatsApp Number *</label>
+                                    <input type="text" id="client-email" name="email" required placeholder="you@brand.com / +880..."
+                                        class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950 border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-gold-500 transition-all">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="client-service" class="block text-xs font-bold uppercase tracking-wider text-gold-300 mb-2">Primary Service Needed *</label>
+                                    <select id="client-service" name="service"
+                                        class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950 border border-white/15 text-white text-sm focus:outline-none focus:border-gold-500 transition-all">
+                                        <option value="Digital Marketing & Paid Ads">Digital Marketing & Paid Ads</option>
+                                        <option value="Web Design & Development">Web Design & Custom Development</option>
+                                        <option value="E-Commerce & Store Design">E-Commerce & Store Design (Shopify/Woo)</option>
+                                        <option value="High-Converting Landing Pages">High-Converting Landing Pages</option>
+                                        <option value="SEO & Organic Growth">SEO & Organic Search Growth</option>
+                                        <option value="Media & Social Management">Media & Social Media Management</option>
+                                        <option value="Branding & Creative Graphics">Branding & Creative Graphics</option>
+                                        <option value="IT & Business Automation">IT & Business Automation</option>
+                                        <option value="Full-Service 360° Growth Package">Full-Service 360° Growth Package</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="client-budget" class="block text-xs font-bold uppercase tracking-wider text-gold-300 mb-2">Estimated Project Budget</label>
+                                    <select id="client-budget" name="budget"
+                                        class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950 border border-white/15 text-white text-sm focus:outline-none focus:border-gold-500 transition-all">
+                                        <option value="Starter ($300 - $700)">Starter ($300 – $700)</option>
+                                        <option value="Growth ($700 - $2,000)" selected>Growth ($700 – $2,000)</option>
+                                        <option value="Scale ($2,000 - $5,000)">Scale ($2,000 – $5,000)</option>
+                                        <option value="Enterprise ($5,000+)">Enterprise ($5,000+)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="client-message" class="block text-xs font-bold uppercase tracking-wider text-gold-300 mb-2">Project Brief & Goals *</label>
+                                <textarea id="client-message" name="message" rows="4" required placeholder="Share your website URL, store goals, or marketing objectives..."
+                                    class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950 border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-gold-500 transition-all"></textarea>
+                            </div>
+
+                            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                                <button type="submit" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-gold-gradient text-obsidian-950 font-bold text-sm shadow-lg shadow-gold-500/20 transition-all cursor-pointer">
+                                    <i class="fa-solid fa-paper-plane"></i>
+                                    <span>Submit Project Request</span>
+                                </button>
+                                <button type="button" id="whatsapp-submit-btn" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shadow-lg shadow-emerald-600/20 transition-all cursor-pointer">
+                                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                                    <span>Send via WhatsApp</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-obsidian-950 text-slate-400 pt-16 pb-10 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+                
+                <!-- Brand Column -->
+                <div class="lg:col-span-2">
+                    <a href="#home" class="inline-block mb-4">
+                        <img src="logo.webp" alt="MediaMAAT Logo" class="h-12 w-auto object-contain rounded-lg"
+                             onerror="this.style.display='none'; document.getElementById('footer-logo-fallback').classList.remove('hidden');">
+                        <div id="footer-logo-fallback" class="hidden font-display font-extrabold text-2xl text-white">
+                            Media<span class="text-gold-400">MAAT</span>
+                        </div>
+                    </a>
+                    <p class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-400 mb-3">
+                        Marketing • Media • Communications
+                    </p>
+                    <p class="text-sm text-slate-400 max-w-md leading-relaxed mb-6">
+                        Strategy | Creativity | Measurable Growth. We partner with ambitious brands to build high-converting websites, e-commerce stores, landing pages, and full-funnel marketing systems.
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <a href="#" aria-label="Facebook" class="w-10 h-10 rounded-xl bg-white/5 hover:bg-gold-500 text-slate-300 hover:text-obsidian-950 flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn" class="w-10 h-10 rounded-xl bg-white/5 hover:bg-gold-500 text-slate-300 hover:text-obsidian-950 flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="w-10 h-10 rounded-xl bg-white/5 hover:bg-gold-500 text-slate-300 hover:text-obsidian-950 flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" aria-label="YouTube" class="w-10 h-10 rounded-xl bg-white/5 hover:bg-gold-500 text-slate-300 hover:text-obsidian-950 flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-xs uppercase tracking-widest mb-4">Agency</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#services" class="hover:text-gold-400 transition-colors">Our Services</a></li>
+                        <li><a href="#portfolio" class="hover:text-gold-400 transition-colors">Completed Works</a></li>
+                        <li><a href="#process" class="hover:text-gold-400 transition-colors">Execution Process</a></li>
+                        <li><a href="#about" class="hover:text-gold-400 transition-colors">Founder & Leadership</a></li>
+                        <li><a href="#reviews" class="hover:text-gold-400 transition-colors">Verified Client Reviews</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-xs uppercase tracking-widest mb-4">Core Expertise</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#services" class="hover:text-gold-400 transition-colors">Digital Marketing & Paid Ads</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition-colors">Web Design & Development</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition-colors">E-Commerce & Store Design</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition-colors">High-Converting Landing Pages</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition-colors">SEO & IT Automation</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; <span id="current-year"></span> MediaMAAT (Media Mart). All rights reserved.</p>
+                <p class="text-gold-500/80">Strategy • Creativity • Measurable Growth</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Quick Action -->
+    <a href="https://wa.me/8801700000000?text=Hello%20MediaMAAT!%20I%20want%20to%20scale%20my%20business." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+       class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white shadow-xl shadow-emerald-600/30 flex items-center justify-center text-2xl transition-transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- ==================== CASE STUDY MODAL POPUP ==================== -->
+    <div id="case-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian-950/85 backdrop-blur-md">
+        <div class="relative w-full max-w-2xl rounded-3xl bg-obsidian-850 border border-gold-500/40 p-6 sm:p-8 shadow-2xl text-slate-200 max-h-[90vh] overflow-y-auto">
+            <button onclick="closeCaseModal()" aria-label="Close Case Study" class="absolute top-5 right-5 w-10 h-10 rounded-xl bg-white/5 hover:bg-gold-500/20 text-slate-300 hover:text-gold-400 flex items-center justify-center transition-colors cursor-pointer">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <span id="modal-category" class="inline-block px-3 py-1 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300 text-xs font-bold uppercase tracking-wider mb-3">
+                Category
+            </span>
+            <h3 id="modal-title" class="font-display font-extrabold text-2xl sm:text-3xl text-white mb-2">Project Title</h3>
+            <p id="modal-metric" class="text-gold-400 font-display font-bold text-lg mb-6">Key Metric</p>
+
+            <div class="space-y-4 text-sm leading-relaxed border-t border-white/10 pt-5">
+                <div>
+                    <h4 class="font-bold text-white uppercase text-xs tracking-wider mb-1 text-gold-300">The Challenge</h4>
+                    <p id="modal-challenge" class="text-slate-300"></p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white uppercase text-xs tracking-wider mb-1 text-gold-300">MediaMAAT Solution</h4>
+                    <p id="modal-solution" class="text-slate-300"></p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white uppercase text-xs tracking-wider mb-2 text-gold-300">Key Deliverables</h4>
+                    <div id="modal-deliverables" class="flex flex-wrap gap-2"></div>
+                </div>
+            </div>
+
+            <div class="mt-8 pt-5 border-t border-white/10 flex flex-col sm:flex-row gap-3 justify-end">
+                <button onclick="closeCaseModal()" class="px-5 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-slate-300 text-xs font-semibold cursor-pointer">Close Preview</button>
+                <a href="#contact" onclick="closeCaseModal()" class="px-6 py-3 rounded-xl bg-gold-gradient text-obsidian-950 text-xs font-bold text-center">Request Similar Results</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
+    <script>
+        // Case Study Data for Interactive Modal
+        const caseStudies = [
+            {
+                category: "E-Commerce & Store Design",
+                title: "Aurelia Couture Luxury Fashion Store",
+                metric: "$145,000+ Monthly Store Revenue • 4.1% Conversion Rate",
+                challenge: "Aurelia Couture suffered from a slow template store with a 78% mobile cart abandonment rate and poor product discovery.",
+                solution: "MediaMAAT engineered a bespoke luxury Shopify storefront with instant predictive search, size-guide drawers, slide-out bundle upsells, and one-tap express checkout.",
+                deliverables: ["Custom Shopify Theme", "Mobile UX Optimization", "Slide-Out Upsell Cart", "Speed Optimization (98/100)", "GA4 E-Commerce Tracking"]
+            },
+            {
+                category: "Landing Page & CRO Funnel",
+                title: "FinPulse AI SaaS Product Launch Funnel",
+                metric: "+310% Qualified Demo Bookings • 14.8% Conversion Rate",
+                challenge: "High paid traffic costs from Google and LinkedIn were yielding fewer than 3% demo signups on their generic homepage.",
+                solution: "We designed a dedicated high-converting landing page featuring an interactive ROI savings calculator, video walkthroughs, and frictionless 2-step lead capture.",
+                deliverables: ["Conversion Copywriting", "Custom Landing Page UI", "Interactive ROI Calculator", "A/B Split Testing", "CRM Webhook Integration"]
+            },
+            {
+                category: "Digital Marketing & Paid Ads",
+                title: "UrbanCart Lifestyle & Tech Omnichannel Ads",
+                metric: "4.8x Blended ROAS • -44% Customer Acquisition Cost",
+                challenge: "iOS privacy updates had broken their Meta pixel attribution, causing wasted ad spend and stagnant monthly order volume.",
+                solution: "Implemented server-side Meta Conversion API (CAPI), launched high-converting UGC video creatives, and built automated dynamic catalog retargeting funnels.",
+                deliverables: ["Meta CAPI Server Tracking", "Direct-Response Video Ads", "Google Shopping Feeds", "Retargeting Funnel Architecture"]
+            },
+            {
+                category: "Corporate Web Design",
+                title: "CrownHaven Developments Property Portal",
+                metric: "99/100 Core Web Vitals • +190% Investor Inquiries",
+                challenge: "Prospective luxury property buyers struggled to explore floor plans and project availability on mobile devices.",
+                solution: "Built an ultra-fast executive corporate website with interactive floor-plan selectors, neighborhood maps, and instant WhatsApp property advisor scheduling.",
+                deliverables: ["Executive Web Design", "Interactive Floor Plans", "WhatsApp Lead Routing", "Technical SEO Foundation"]
+            },
+            {
+                category: "WooCommerce Store Design",
+                title: "VelvetBloom Organic Cosmetics Store",
+                metric: "+225% Average Order Value • 3.9x Repeat Purchase Rate",
+                challenge: "Customers were only buying single low-ticket items, making paid acquisition margins tight.",
+                solution: "Designed a custom WooCommerce store with a 'Build Your Skincare Routine' bundle builder, local & international payment gateways, and automated WhatsApp cart recovery.",
+                deliverables: ["Custom WooCommerce Build", "Routine Bundle Builder", "Payment Gateway Setup", "Automated Cart Recovery"]
+            },
+            {
+                category: "Technical & Local SEO",
+                title: "PrimeMed Diagnostics Organic Search Dominance",
+                metric: "#1 Google Rankings for 34 Keywords • 1,600+ Monthly Calls",
+                challenge: "Competitors dominated local search results for high-value diagnostic tests and specialist consultations.",
+                solution: "Executed comprehensive medical schema markup, localized service landing pages, authority backlink outreach, and Google Business Profile optimization.",
+                deliverables: ["Technical SEO Audit", "Medical Schema Markup", "34 Ranked Landing Pages", "Google Business Optimization"]
+            },
+            {
+                category: "IT & Business Automation",
+                title: "Apex Global Edu AI & CRM Automation System",
+                metric: "24/7 Instant Lead Qualification • +68% Counselor Show-Up Rate",
+                challenge: "Hundreds of student inquiries arrived after office hours on WhatsApp and Instagram, going cold before counselors replied the next day.",
+                solution: "Deployed an AI-powered WhatsApp & Messenger qualification bot integrated directly with a custom counselor CRM and automated calendar booking.",
+                deliverables: ["WhatsApp AI Sales Bot", "Instagram DM Automation", "Custom Counselor CRM", "Automated SMS/WhatsApp Reminders"]
+            },
+            {
+                category: "Brand Identity & Media Production",
+                title: "Nexus Roasters & Cafe Launch Campaign",
+                metric: "1.8M+ Organic Video Views • Sold Out Initial Inventory in 11 Days",
+                challenge: "Entering a competitive specialty coffee market required immediate brand authority and viral social traction.",
+                solution: "Crafted a gold-and-obsidian luxury brand identity, packaging system, cinematic Reels production, and coordinated creator launch campaign.",
+                deliverables: ["Logo & Brand Identity", "Packaging Mockups", "Commercial Reels Production", "Influencer Launch Strategy"]
+            }
+        ];
+
+        function openCaseModal(index) {
+            const study = caseStudies[index];
+            if (!study) return;
+
+            document.getElementById('modal-category').textContent = study.category;
+            document.getElementById('modal-title').textContent = study.title;
+            document.getElementById('modal-metric').textContent = study.metric;
+            document.getElementById('modal-challenge').textContent = study.challenge;
+            document.getElementById('modal-solution').textContent = study.solution;
+
+            const deliverablesContainer = document.getElementById('modal-deliverables');
+            deliverablesContainer.innerHTML = '';
+            study.deliverables.forEach(item => {
+                const badge = document.createElement('span');
+                badge.className = 'px-3 py-1 rounded-lg bg-obsidian-950 border border-gold-500/25 text-xs text-gold-300 font-medium';
+                badge.textContent = item;
+                deliverablesContainer.appendChild(badge);
+            });
+
+            const modal = document.getElementById('case-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeCaseModal() {
+            const modal = document.getElementById('case-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        // Close modal on backdrop click or Escape key
+        document.getElementById('case-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'case-modal') closeCaseModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeCaseModal();
+        });
+
+        function selectService(serviceName) {
+            const dropdown = document.getElementById('client-service');
+            if (dropdown) dropdown.value = serviceName;
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Dynamic Copyright Year
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // Mobile Menu Drawer Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+            const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+            function toggleMobileMenu() {
+                const isHidden = mobileMenu.classList.contains('hidden');
+                if (isHidden) {
+                    mobileMenu.classList.remove('hidden');
+                    menuIcon.classList.remove('fa-bars');
+                    menuIcon.classList.add('fa-xmark');
+                } else {
+                    mobileMenu.classList.add('hidden');
+                    menuIcon.classList.remove('fa-xmark');
+                    menuIcon.classList.add('fa-bars');
+                }
+            }
+
+            mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (!mobileMenu.classList.contains('hidden')) toggleMobileMenu();
+                });
+            });
+
+            // Portfolio Category Filtering
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const portfolioCards = document.querySelectorAll('.portfolio-card');
+
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const filter = btn.getAttribute('data-filter');
+
+                    filterButtons.forEach(b => {
+                        b.className = 'filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-obsidian-850 text-slate-300 border border-white/10 hover:border-gold-500/40 transition-all cursor-pointer';
+                    });
+                    btn.className = 'filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-gold-gradient text-obsidian-950 shadow-md transition-all cursor-pointer';
+
+                    portfolioCards.forEach(card => {
+                        const category = card.getAttribute('data-category');
+                        if (filter === 'all' || category === filter) {
+                            card.classList.remove('hidden');
+                        } else {
+                            card.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+
+            // Contact Form Submission & Validation
+            const contactForm = document.getElementById('contact-form');
+            const formFeedback = document.getElementById('form-feedback');
+            const whatsappSubmitBtn = document.getElementById('whatsapp-submit-btn');
+
+            function showFeedback(message, isSuccess) {
+                formFeedback.textContent = message;
+                formFeedback.className = 'mb-6 p-4 rounded-2xl text-sm font-medium border';
+                if (isSuccess) {
+                    formFeedback.classList.add('bg-emerald-500/15', 'text-emerald-300', 'border-emerald-500/30');
+                } else {
+                    formFeedback.classList.add('bg-rose-500/15', 'text-rose-300', 'border-rose-500/30');
+                }
+            }
+
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const name = document.getElementById('client-name').value.trim();
+                const email = document.getElementById('client-email').value.trim();
+                const service = document.getElementById('client-service').value;
+                const budget = document.getElementById('client-budget').value;
+                const message = document.getElementById('client-message').value.trim();
+
+                if (!name || !email || !message) {
+                    showFeedback('Please enter your name, contact info, and project brief before submitting.', false);
+                    return;
+                }
+
+                showFeedback(`Thank you, ${name}! Your MediaMAAT proposal request for "${service}" (${budget}) has been received. Our strategist will reach out to ${email} shortly.`, true);
+                contactForm.reset();
+            });
+
+            // Direct WhatsApp Inquiry
+            whatsappSubmitBtn.addEventListener('click', () => {
+                const name = document.getElementById('client-name').value.trim() || 'Prospective Client';
+                const service = document.getElementById('client-service').value;
+                const budget = document.getElementById('client-budget').value;
+                const message = document.getElementById('client-message').value.trim() || 'I would like to discuss a project.';
+
+                // Replace 8801700000000 with your actual agency WhatsApp number
+                const phoneNumber = '8801700000000';
+                const text = encodeURIComponent(`Hello MediaMAAT!\nName: ${name}\nService: ${service}\nBudget: ${budget}\nDetails: ${message}`);
+                window.open(`https://wa.me/${phoneNumber}?text=${text}`, '_blank', 'noopener,noreferrer');
+            });
+        });
+    </script>
+</body>
+</html>
